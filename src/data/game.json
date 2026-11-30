@@ -692,6 +692,76 @@
   },
   "codes": [
     {
+      "code": "LUCKYCATS",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "CATAWAKENING",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "HAUNTEDHOUSE",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "MECHAFORGE",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "OCCULTTREE",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "WINGSPASSIVES",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "ACCESSORYPASSIVES",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "AMULETSINGHOSTLY",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "MINERSZONE",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "code": "SORRYFORDELAY",
+      "reward": "200 Emeralds",
+      "tier": "feature",
+      "status": "verified",
+      "lastChecked": "2026-12-01"
+    },
+    {
       "code": "ORIGINS",
       "reward": "200 Emeralds",
       "tier": "feature",
